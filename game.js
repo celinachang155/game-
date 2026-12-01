@@ -1,74 +1,74 @@
-// Lista das 10 rodadas com dificuldade progressiva (multiplicação, divisão, potenciação e raiz quadrada)
+// Lista das 10 novas rodadas com dificuldade progressiva
 const bancoDePerguntas = [
   {
     categoria: "Multiplicação",
-    pergunta: "Quanto é 6 × 7?",
-    opcoes: ["42", "36", "48", "49"],
-    correta: "42",
-    explicacao: "6 grupos de 7 somam 42 (6 × 7 = 42)."
+    pergunta: "Quanto é 8 × 9?",
+    opcoes: ["72", "64", "81", "63"],
+    correta: "72",
+    explicacao: "8 × 10 é 80; tirando um 8, chegamos a 72."
   },
   {
     categoria: "Divisão",
-    pergunta: "Quanto é 56 ÷ 8?",
-    opcoes: ["7", "6", "8", "9"],
-    correta: "7",
-    explicacao: "Como 8 × 7 = 56, dividir 56 por 8 dá 7."
+    pergunta: "Quanto é 84 ÷ 7?",
+    opcoes: ["12", "11", "14", "13"],
+    correta: "12",
+    explicacao: "Como 7 × 10 = 70 e 7 × 2 = 14, somando dá 12."
   },
   {
     categoria: "Multiplicação",
-    pergunta: "Quanto é 12 × 9?",
-    opcoes: ["108", "98", "112", "96"],
-    correta: "108",
-    explicacao: "12 × 10 é 120; tirando um 12, chegamos a 108."
+    pergunta: "Quanto é 15 × 6?",
+    opcoes: ["90", "80", "96", "75"],
+    correta: "90",
+    explicacao: "15 × 2 = 30, e 30 × 3 = 90."
   },
   {
     categoria: "Divisão",
-    pergunta: "Quanto é 144 ÷ 12?",
-    opcoes: ["12", "11", "14", "10"],
-    correta: "12",
-    explicacao: "12 × 12 = 144, então o resultado da divisão é 12."
+    pergunta: "Quanto é 135 ÷ 9?",
+    opcoes: ["15", "14", "16", "13"],
+    correta: "15",
+    explicacao: "9 × 15 = 135 (90 + 45 = 135)."
   },
   {
     categoria: "Potenciação",
-    pergunta: "Quanto é 5² (5 elevado a 2)?",
-    opcoes: ["25", "10", "15", "32"],
-    correta: "25",
-    explicacao: "5² significa 5 × 5, que é igual a 25 (não 5 × 2)."
+    pergunta: "Quanto é 6² (6 elevado a 2)?",
+    opcoes: ["36", "12", "18", "64"],
+    correta: "36",
+    explicacao: "6² significa 6 × 6, que é igual a 36."
   },
   {
     categoria: "Potenciação",
-    pergunta: "Quanto é 2⁴ (2 elevado a 4)?",
-    opcoes: ["16", "8", "12", "6"],
-    correta: "16",
-    explicacao: "2⁴ = 2 × 2 × 2 × 2 = 16."
+    pergunta: "Quanto é 4³ (4 elevado a 3)?",
+    opcoes: ["64", "12", "16", "48"],
+    correta: "64",
+    explicacao: "4³ = 4 × 4 × 4 = 16 × 4 = 64."
   },
   {
     categoria: "Raiz Quadrada",
-    pergunta: "Qual é a raiz quadrada de 49 (√49)?",
-    opcoes: ["7", "6", "8", "24"],
-    correta: "7",
-    explicacao: "√49 = 7 porque 7 × 7 = 49."
+    pergunta: "Qual é a raiz quadrada de 64 (√64)?",
+    opcoes: ["8", "6", "7", "32"],
+    correta: "8",
+    explicacao: "√64 = 8 porque 8 × 8 = 64."
   },
   {
     categoria: "Potenciação",
-    pergunta: "Quanto é 3³ (3 elevado a 3)?",
-    opcoes: ["27", "9", "18", "81"],
-    correta: "27",
-    explicacao: "3³ = 3 × 3 × 3 = 9 × 3 = 27."
+    pergunta: "Quanto é 10³ (10 elevado a 3)?",
+    opcoes: ["1000", "30", "100", "300"],
+    correta: "1000",
+    explicacao: "10³ = 10 × 10 × 10 = 1000 (basta colocar 3 zeros)."
   },
   {
     categoria: "Raiz Quadrada",
-    pergunta: "Qual é a raiz quadrada de 121 (√121)?",
-    opcoes: ["11", "12", "13", "21"],
-    correta: "11",
-    explicacao: "√121 = 11 porque 11 × 11 = 121."
+    pergunta: "Qual é a raiz quadrada de 169 (√169)?",
+    opcoes: ["13", "12", "14", "16"],
+    correta: "13",
+    explicacao: "√169 = 13 porque 13 × 13 = 169."
   },
   {
     categoria: "Desafio Final: Raiz e Potência",
-    pergunta: "Quanto é √81 + 2³?",
-    opcoes: ["17", "15", "18", "14"],
-    correta: "17",
-    explicacao: "√81 = 9 e 2³ = 8. Somando os dois: 9 + 8 = 17."
+    pergunta: "Quanto é √100 + 3²?",
+    opcoes: ["19", "16", "29", "18"],
+    correta: "19",
+    explicacao: "√100 = 10 e 3² = 9. Somando os dois: 10 + 9 = 19."
   }
 ];
 
@@ -163,7 +163,7 @@ function carregarRodada() {
     botaoBalao.type = "button";
     botaoBalao.className = `balao balao-${indice}`;
     botaoBalao.textContent = opcao;
-    botaoBalao.setAttribute("aria-label", `Balão com resposta ${opcao}`);
+    botaoBalao.setAttribute("aria-label", `Opção de resposta ${opcao}`);
 
     botaoBalao.addEventListener("click", () => {
       verificarResposta(opcao, botaoBalao);
@@ -180,7 +180,6 @@ function verificarResposta(respostaEscolhida, balaoClicado) {
   const questao = bancoDePerguntas[rodadaAtual];
   const todosBaloes = gradeBaloes.querySelectorAll(".balao");
 
-  // Trava todos os balões para o jogador não clicar duas vezes
   todosBaloes.forEach((balao) => {
     balao.disabled = true;
     if (balao.textContent === questao.correta) {
@@ -202,7 +201,6 @@ function verificarResposta(respostaEscolhida, balaoClicado) {
 
   atualizarPainel();
 
-  // Ajusta o texto do botão conforme a situação do jogo
   if (vidas <= 0) {
     botaoProximo.textContent = "Ver Resultado";
   } else if (rodadaAtual + 1 >= bancoDePerguntas.length) {
@@ -259,7 +257,6 @@ function finalizarJogo(venceu) {
 
   const tempoEmMs = Date.now() - tempoInicio;
 
-  // Contrato com o portal: envia pontuação e tempo ao terminar
   window.parent.postMessage(
     {
       type: "vrgame:finish",
@@ -296,13 +293,11 @@ botaoReiniciar.addEventListener("click", iniciarJogo);
 
 // --- INTEGRAÇÃO COM O PORTAL DA ESCOLA ---
 
-// Avisa o portal qual é a altura atual do jogo
 function notificarAlturaPortal() {
   const altura = document.documentElement.scrollHeight;
   window.parent.postMessage({ type: "vrgame:resize", height: altura }, "*");
 }
 
-// Escuta comandos de tema e tela cheia vindos do portal
 window.addEventListener("message", (evento) => {
   const dados = evento.data;
   if (!dados || typeof dados !== "object") return;
@@ -320,10 +315,8 @@ window.addEventListener("message", (evento) => {
   }
 });
 
-// Observa mudanças de tamanho da janela para avisar o portal
 window.addEventListener("resize", notificarAlturaPortal);
 
-// Avisa o portal assim que o jogo terminar de carregar
 window.addEventListener("DOMContentLoaded", () => {
   window.parent.postMessage({ type: "vrgame:ready" }, "*");
   notificarAlturaPortal();
