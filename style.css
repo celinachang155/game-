@@ -3,8 +3,8 @@
   --cor-cartao: #ffffff;
   --cor-texto: #1e1538;
   --cor-texto-suave: #5a4e7c;
-  --cor-primaria: #6c3ce9;
-  --cor-primaria-borda: #4b21bd;
+  --cor-primaria: #a797cf;
+  --cor-primaria-borda: #886cd4;
   --cor-borda: #dfd7fa;
   --cor-caixa-pergunta: #f8f6ff;
   --cor-acerto-fundo: #dcfce7;
@@ -12,7 +12,7 @@
   --cor-acerto-texto: #14532d;
   --cor-erro-fundo: #fee2e2;
   --cor-erro-borda: #ef4444;
-  --cor-erro-texto: #7f1d1d;
+  --cor-erro-texto: #bb3a13;
   --sombra-cartao: 0 20px 45px rgba(45, 22, 105, 0.12);
 }
 
@@ -22,7 +22,7 @@
   --cor-texto: #f8f6ff;
   --cor-texto-suave: #bfb4e0;
   --cor-primaria: #976ef7;
-  --cor-primaria-borda: #6b42c9;
+  --cor-primaria-borda: #c68ef3;
   --cor-borda: #36285c;
   --cor-caixa-pergunta: #271d45;
   --cor-acerto-fundo: #143824;
@@ -152,7 +152,7 @@ body {
   border-bottom: 4px solid var(--cor-primaria-borda);
   border-radius: 16px;
   background-color: var(--cor-primaria);
-  color: #ffffff;
+  color: #e0b7f0;
   font-size: 1.18rem;
   font-weight: 700;
   cursor: pointer;
@@ -285,14 +285,14 @@ body {
 /* Cores personalizadas: lilás claro, azul marinho, verde claro e vermelho vinho claro */
 .balao-0 {
   background-color: #d8b4fe;
-  color: #2e1065;
-  border-bottom-color: #a855f7;
+  color: #b29cda;
+  border-bottom-color: #906faf;
 }
 
 .balao-1 {
-  background-color: #1e3a8a;
+  background-color: #94a6da;
   color: #ffffff;
-  border-bottom-color: #172554;
+  border-bottom-color: #667fd3;
 }
 
 .balao-2 {
