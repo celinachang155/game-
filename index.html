@@ -7,31 +7,11 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <!-- Céu estrelado discreto nos cantos (estrelas como destaque principal) -->
-  <div class="fundo-estrelado" aria-hidden="true">
-    <svg class="estrela-canto st-1" viewBox="0 0 24 24">
-      <path d="M12 2l2.9 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l7.1-1.01L12 2z" fill="#fbbf24"/>
-    </svg>
-    <svg class="estrela-canto st-2" viewBox="0 0 24 24">
-      <path d="M12 2l2.9 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l7.1-1.01L12 2z" fill="#fde047"/>
-    </svg>
-    <svg class="estrela-canto st-3" viewBox="0 0 24 24">
-      <path d="M12 2l2.9 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l7.1-1.01L12 2z" fill="#fbbf24"/>
-    </svg>
-    <svg class="estrela-canto st-4" viewBox="0 0 24 24">
-      <path d="M12 2l2.9 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l7.1-1.01L12 2z" fill="#f59e0b"/>
-    </svg>
-    <span class="brilho b-1">✦</span>
-    <span class="brilho b-2">✦</span>
-    <span class="brilho b-3">✧</span>
-    <span class="brilho b-4">✧</span>
-  </div>
-
-  <!-- Container principal do jogo -->
+  <!-- Container principal do jogo em destaque total -->
   <main class="cartao-jogo" id="app">
     <header class="cabecalho">
       <div class="titulo-area">
-        <h1><span class="icone-estrela-titulo">⭐</span> Douringo</h1>
+        <h1>Douringo</h1>
         <span class="subtitulo" id="indicador-rodada">Rodada 1 de 10</span>
       </div>
 
@@ -41,7 +21,7 @@
           <span id="valor-vidas" class="valor-vidas">❤️❤️❤️❤️</span>
         </div>
         <div class="caixa-status destaque-pontos" aria-label="Pontuação atual">
-          <span class="rotulo">Estrelas</span>
+          <span class="rotulo">Pontos</span>
           <span id="valor-pontos" class="valor-pontos">0</span>
         </div>
         <button id="botao-tema" class="botao-icone" type="button" aria-label="Alternar tema claro ou escuro" title="Mudar tema">
@@ -55,12 +35,12 @@
       <div class="barra-progresso-preenchimento" id="barra-progresso"></div>
     </div>
 
-    <!-- Tela inicial -->
+    <!-- Tela inicial direta e limpa -->
     <section id="tela-inicio" class="secao-central">
-      <div class="emblema-estrela" aria-hidden="true">⭐</div>
-      <h2>Pronta para conquistar todas as estrelas?</h2>
-      <p>Resolva 10 desafios de multiplicação, divisão, potenciação e raiz quadrada. Você tem 4 vidas!</p>
-      <button id="botao-comecar" class="botao-principal" type="button">Começar Desafio</button>
+      <span class="etiqueta-inicio">Matemática • 9º Ano</span>
+      <h2>Desafio Douringo</h2>
+      <p>Resolva 10 questões de multiplicação, divisão, potenciação e raiz quadrada. Você tem 4 vidas!</p>
+      <button id="botao-comecar" class="botao-principal" type="button">Começar Agora</button>
     </section>
 
     <!-- Área ativa das perguntas -->
@@ -84,7 +64,7 @@
 
     <!-- Tela final de resultado -->
     <section id="tela-fim" class="secao-central oculto">
-      <div class="emblema-estrela" id="icone-final" aria-hidden="true">🏆</div>
+      <div class="icone-resultado" id="icone-final" aria-hidden="true">🏆</div>
       <h2 id="titulo-final">Parabéns!</h2>
       <p id="mensagem-final">Você completou todas as rodadas!</p>
       <div class="resumo-final">
