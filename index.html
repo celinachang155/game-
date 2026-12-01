@@ -16,7 +16,7 @@
     <header class="cabecalho">
       <div class="titulo-area">
         <h1>Douringo</h1>
-        <span class="subtitulo" id="indicador-rodada">Rodada 1 de 10</span>
+        <span class="subtitulo" id="indicador-rodada">Escolha um nível</span>
       </div>
 
       <div class="status-area">
@@ -35,15 +35,31 @@
     </header>
 
     <!-- Barra de progresso das 10 rodadas -->
-    <div class="barra-progresso-fundo" role="progressbar" aria-valuemin="0" aria-valuemax="10" aria-valuenow="1" id="barra-progresso-container">
+    <div class="barra-progresso-fundo" role="progressbar" aria-valuemin="0" aria-valuemax="10" aria-valuenow="0" id="barra-progresso-container">
       <div class="barra-progresso-preenchimento" id="barra-progresso"></div>
     </div>
 
-    <!-- Tela inicial -->
+    <!-- Tela inicial com seleção de níveis -->
     <section id="tela-inicio" class="secao-central">
       <span class="etiqueta-inicio">Matemática • 9º Ano</span>
       <h2>Desafio Douringo</h2>
-      <p>Resolva 10 questões de multiplicação, divisão, potenciação e raiz quadrada. Você tem 4 vidas!</p>
+      <p>Escolha o nível de dificuldade para encarar 10 questões. Você tem 4 vidas!</p>
+
+      <div class="grade-niveis" role="group" aria-label="Seleção de nível">
+        <button type="button" class="botao-nivel nivel-facil selecionado" data-nivel="facil">
+          🌱 Fácil
+        </button>
+        <button type="button" class="botao-nivel nivel-medio" data-nivel="medio">
+          ⚡ Médio
+        </button>
+        <button type="button" class="botao-nivel nivel-dificil" data-nivel="dificil">
+          🔥 Difícil
+        </button>
+        <button type="button" class="botao-nivel nivel-super" data-nivel="super">
+          👑 Super Difícil
+        </button>
+      </div>
+
       <button id="botao-comecar" class="botao-principal" type="button">Começar Agora</button>
     </section>
 
@@ -73,7 +89,11 @@
       <p id="mensagem-final">Você completou todas as rodadas!</p>
       <div class="resumo-final">
         <div class="item-resumo">
-          <span>Pontuação Final</span>
+          <span>Nível</span>
+          <strong id="nivel-final">Fácil</strong>
+        </div>
+        <div class="item-resumo">
+          <span>Pontuação</span>
           <strong id="pontos-finais">0</strong>
         </div>
         <div class="item-resumo">
@@ -81,7 +101,7 @@
           <strong id="acertos-finais">0 / 10</strong>
         </div>
       </div>
-      <button id="botao-reiniciar" class="botao-principal" type="button">Jogar Novamente</button>
+      <button id="botao-reiniciar" class="botao-principal" type="button">Escolher Nível / Jogar de Novo</button>
     </section>
   </main>
 
