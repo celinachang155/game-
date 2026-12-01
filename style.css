@@ -1,39 +1,37 @@
 :root {
   --cor-fundo: #efe7ff;
-  --cor-bolinha: #dfd0ff;
-  --cor-cartao: #fffdff;
+  --cor-cartao: rgba(255, 253, 255, 0.90);
   --cor-texto: #3b2d5e;
   --cor-texto-suave: #6e5d96;
   --cor-primaria: #9b72f2;
   --cor-primaria-borda: #7c52d4;
   --cor-borda: #e2d4fc;
-  --cor-caixa-pergunta: #f8f4ff;
+  --cor-caixa-pergunta: rgba(248, 244, 255, 0.92);
   --cor-acerto-fundo: #e4f9ec;
   --cor-acerto-borda: #86efac;
   --cor-acerto-texto: #166534;
   --cor-erro-fundo: #ffe8ec;
   --cor-erro-borda: #fda4af;
   --cor-erro-texto: #9f1239;
-  --sombra-cartao: 0 16px 38px rgba(139, 108, 204, 0.16);
+  --sombra-cartao: 0 16px 38px rgba(139, 108, 204, 0.22);
 }
 
 [data-theme="dark"] {
   --cor-fundo: #1c162e;
-  --cor-bolinha: #282040;
-  --cor-cartao: #261e3d;
+  --cor-cartao: rgba(38, 30, 61, 0.92);
   --cor-texto: #f5f0ff;
   --cor-texto-suave: #cbbbe8;
   --cor-primaria: #b292f8;
   --cor-primaria-borda: #8865d6;
   --cor-borda: #403463;
-  --cor-caixa-pergunta: #30264d;
+  --cor-caixa-pergunta: rgba(48, 38, 77, 0.92);
   --cor-acerto-fundo: #173b27;
   --cor-acerto-borda: #4ade80;
   --cor-acerto-texto: #bbf7d0;
   --cor-erro-fundo: #471d24;
   --cor-erro-borda: #fb7185;
   --cor-erro-texto: #fecdd3;
-  --sombra-cartao: 0 16px 38px rgba(0, 0, 0, 0.45);
+  --sombra-cartao: 0 16px 38px rgba(0, 0, 0, 0.5);
 }
 
 * {
@@ -44,13 +42,11 @@
 
 body {
   font-family: "Architects Daughter", "Comic Sans MS", cursive, sans-serif;
+  background-image: url("fundo.jpg");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
   background-color: var(--cor-fundo);
-  /* Fundo lilás claro fofo com textura suave de poá (bolinhas delicadas) */
-  background-image: 
-    radial-gradient(var(--cor-bolinha) 2.5px, transparent 2.5px),
-    radial-gradient(var(--cor-bolinha) 2.5px, var(--cor-fundo) 2.5px);
-  background-size: 36px 36px;
-  background-position: 0 0, 18px 18px;
   color: var(--cor-texto);
   min-height: 100vh;
   display: flex;
@@ -64,11 +60,12 @@ button {
   font-family: "Architects Daughter", "Comic Sans MS", cursive, sans-serif;
 }
 
-/* Cartão principal grande e aconchegante */
+/* Cartão principal com leve transparência para aparecer o fundo */
 .cartao-jogo {
   width: 100%;
   max-width: 680px;
   background-color: var(--cor-cartao);
+  backdrop-filter: blur(4px);
   border: 3px solid var(--cor-borda);
   border-radius: 28px;
   padding: 32px;
@@ -268,7 +265,7 @@ button {
   line-height: 1.3;
 }
 
-/* Botões de resposta em tons pastéis suaves (lilás, azul marinho pastel, verde menta e vinho rosado pastel) */
+/* Botões de resposta nas 4 cores pedidas */
 .grade-baloes {
   width: 100%;
   display: grid;
@@ -292,37 +289,37 @@ button {
   justify-content: center;
 }
 
-/* 1. Lilás pastel */
+/* 1. Lilás claro */
 .balao-0 {
   background-color: #e4ccff;
   color: #4c1d95;
   border-bottom-color: #c084fc;
 }
 
-/* 2. Azul marinho pastel (suave) */
+/* 2. Azul marinho */
 .balao-1 {
-  background-color: #5b7bb2;
+  background-color: #1e3a8a;
   color: #ffffff;
-  border-bottom-color: #3f5a8a;
+  border-bottom-color: #172554;
 }
 
-/* 3. Verde claro pastel */
+/* 3. Verde claro */
 .balao-2 {
   background-color: #bbf7d0;
   color: #14532d;
   border-bottom-color: #4ade80;
 }
 
-/* 4. Vermelho vinho claro pastel */
+/* 4. Vermelho vinho claro */
 .balao-3 {
-  background-color: #e598a8;
-  color: #581224;
-  border-bottom-color: #be6679;
+  background-color: #d96b82;
+  color: #ffffff;
+  border-bottom-color: #a83c53;
 }
 
 .balao:hover:not(:disabled) {
   transform: translateY(-2px);
-  filter: brightness(1.03);
+  filter: brightness(1.04);
 }
 
 .balao:active:not(:disabled) {
