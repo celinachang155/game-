@@ -273,7 +273,6 @@ body {
   border: none;
   border-bottom: 4px solid rgba(0, 0, 0, 0.25);
   border-radius: 18px;
-  color: #ffffff;
   font-size: 1.65rem;
   font-weight: 800;
   cursor: pointer;
@@ -283,14 +282,34 @@ body {
   justify-content: center;
 }
 
-.balao-0 { background-color: #e11d48; }
-.balao-1 { background-color: #6c3ce9; }
-.balao-2 { background-color: #0284c7; }
-.balao-3 { background-color: #d97706; }
+/* Cores personalizadas: lilás claro, azul marinho, verde claro e vermelho vinho claro */
+.balao-0 {
+  background-color: #d8b4fe;
+  color: #2e1065;
+  border-bottom-color: #a855f7;
+}
+
+.balao-1 {
+  background-color: #1e3a8a;
+  color: #ffffff;
+  border-bottom-color: #172554;
+}
+
+.balao-2 {
+  background-color: #86efac;
+  color: #064e3b;
+  border-bottom-color: #22c55e;
+}
+
+.balao-3 {
+  background-color: #be4d63;
+  color: #ffffff;
+  border-bottom-color: #881337;
+}
 
 .balao:hover:not(:disabled) {
   transform: translateY(-2px);
-  filter: brightness(1.08);
+  filter: brightness(1.05);
 }
 
 .balao:active:not(:disabled) {
@@ -300,17 +319,21 @@ body {
 
 .balao:disabled {
   cursor: default;
-  opacity: 0.6;
+  opacity: 0.65;
 }
 
 .balao.correto {
   background-color: #16a34a !important;
+  color: #ffffff !important;
+  border-bottom-color: #14532d !important;
   opacity: 1 !important;
   transform: scale(1.02);
 }
 
 .balao.errado {
   background-color: #dc2626 !important;
+  color: #ffffff !important;
+  border-bottom-color: #7f1d1d !important;
   opacity: 1 !important;
 }
 
